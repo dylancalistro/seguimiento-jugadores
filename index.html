@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Agregar Jugador</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="fondo">
+
+<header>
+  <h1>⚽ Gestión de Jugadores</h1>
+  <nav>
+    <a href="index.html">Agregar Jugador</a>
+    <a href="jugadores.html">Ver Jugadores</a>
+  </nav>
+</header>
+
+<main class="card">
+  <h2>Nuevo Jugador</h2>
+
+  <input id="nombre" placeholder="Nombre y Apellido">
+  <input id="posicionPrincipal" placeholder="Posición Principal">
+  <input id="posicionSecundaria" placeholder="Posición Secundaria">
+  <input id="pierna" placeholder="Pierna Hábil">
+  <input id="nivel" placeholder="Nivel Competitivo">
+
+  <label>Foto del jugador:</label>
+  <input type="file" id="foto" accept="image/*">
+
+  <textarea id="observaciones" placeholder="Observaciones"></textarea>
+
+  <button onclick="guardarJugador()">Guardar Jugador</button>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
